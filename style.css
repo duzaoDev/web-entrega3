@@ -1,0 +1,121 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #ffffff; /* Fundo branco da página */
+        }
+
+        header {
+            background-color: #2e2e2e; /* Fundo preto */
+            color: #ffffff;
+            display: flex;
+            justify-content: space-between; /* Separa menu e login */
+            align-items: center;
+            padding: 20px 40px;
+        }
+
+        /*nav span {
+            color: #ffffff;
+            text-decoration: none;
+            margin-right: 25px;
+            font-size: 1.1rem;
+        }
+
+        nav span:hover {
+            text-decoration: underline; 
+            background-color: #ffffff;
+        }*/
+
+        nav span {
+            color: #ffffff;
+            margin-right: 15px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            
+            /* TRANSFORMAÇÃO EM BOTÃO */
+            padding: 12px;          /* Espaço interno para dar corpo */
+            background-color: #2e2e2e;   /* Um cinza bem escuro, quase preto */
+            border-radius: 20px;
+            
+            /* PREPARAÇÃO DA ANIMAÇÃO */
+            transition: all 1s ease;   /* Animação rápida para parecer clique */
+            box-shadow: 2px 2px 0px #202020; /* Essa "borda" inferior cria a altura 3D */
+        }
+
+        nav span:hover {
+            color: #2e2e2e;
+            text-decoration: none;       /* Tira o sublinhado antigo */
+            background-color: #ffffff;   /* Fica levemente mais claro */
+            
+            /* A MÁGICA DO AFUNDAR */
+            transform: translateY(4px);  /* Empurra o botão 4px para baixo */
+            box-shadow: 0px 0px 0px #ffffff;/* Remove a sombra inferior (altura) */
+        }
+
+
+        .login-button {
+            font-size: 1.1rem;
+            cursor: pointer;
+        }
+
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto; /* Centraliza na tela */
+            display: grid;
+            /* Cria 2 colunas de tamanho igual */
+            grid-template-columns: 1fr 1fr; 
+            gap: 30px; /* Espaço entre os cards */
+            padding: 0 20px;
+        }
+
+    
+        .card {
+            background-color: #808080; /* O cinza do fundo do card */
+            color: white;
+            display: flex; /* Coloca imagem ao lado do texto */
+            box-shadow: 5px 5px 10px rgba(0,0,0,0.4); /* Sombra projetada */
+            height: 250px; /* Altura fixa para padronizar */
+            overflow: hidden;
+            padding: 10px; /* Espaçamento interno (borda cinza) */
+        }
+
+
+        .card img {
+            width: 45%; /* Ocupa um pouco menos da metade */
+            height: 100%;
+            object-fit: cover; /* Garante que a imagem preencha sem distorcer */
+            display: block;
+            box-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+
+        .card-content {
+            width: 55%;
+            padding: 0 0 0 20px; /* Espaço entre imagem e texto */
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        .card-content p {
+            font-size: 1rem;
+            line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 10; 
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr; /* Vira 1 coluna no celular */
+            }
+            header {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
