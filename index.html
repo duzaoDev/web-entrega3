@@ -1,107 +1,80 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Repositório de Filmes</title>
+    <title>Repositório de Filmes - Início</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
 </head>
 <body>
     <header>
         <nav>
-            <span onclick="filtrar('tudo')">Início</span>
-            <span onclick="filtrar('serie')">Séries</span>
-            <span onclick="filtrar('filme')">Filmes</span>
-            <span onclick="filtrar('doc')">Documentários</span>
+            <a href="index.html">Início</a>
+            <a href="filmes.html">Filmes</a>
+            <a href="series.html">Séries</a>
+            <a href="doc.html">Documentários</a>
         </nav>
-        <div class="login-button">Login</div>
+        <div class="login-button"><a href="login.html">Login</a></div>
     </header>
 
     <div class="container">
         <div class="card filme">
             <img src="https://static.wixstatic.com/media/c14510_40ea84b9cf51469d9961ee708c7f18e0.jpg/v1/fill/w_608,h_810,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/c14510_40ea84b9cf51469d9961ee708c7f18e0.jpg">
             <div class="card-content">
-                <h3>Um sonho de liberdade</h3>
-                <h4>The Shawkshank Redemption</h4>
-                <p>Dois homens presos se reúnem ao longo de vários anos, encontrando consolo e eventual redenção através de atos de decência comum.</p>
+                <h3 class="title">Um sonho de liberdade (1994)</h3>
+                <h4 class="originalTitle">The Shawkshank Redemption</h4>
+                <p class="description">Dois homens presos se reúnem ao longo de vários anos, encontrando consolo e eventual redenção através de atos de decência comum.</p>
             </div>
         </div>
 
         <div class="card filme">
             <img src="https://br.web.img3.acsta.net/c_310_420/medias/nmedia/18/90/93/20/20120876.jpg">
             <div class="card-content">
-                <h3>O poderoso chefão</h3>
-                <h4>The Godfather</h4>
-                <p>O patriarca idoso de uma dinastia do crime organizado transfere o controle de seu império clandestino para seu filho relutante.</p>
-            </div>
-        </div>
-
-        <div class="card doc">
-            <img src="https://placehold.co/300x400/orange/white?text=Fresh+Prince" alt="place-holder">
-            <div class="card-content">
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa at veritatis id molestiae error, eligendi delectus tenetur vitae amet natus incidunt officia itaque quo optio accusantium nemo perspiciatis, non dolorum?
-                Inventore porro velit a. Ratione quae tenetur sint reiciendis nihil veniam rerum perferendis ad repellendus quia consequatur, tempore vero quos odio nisi. Mollitia deleniti aspernatur consectetur id illo natus in!
-                Recusandae, assumenda nostrum at quidem autem quas rerum aliquam repellat illum voluptates commodi modi odio nihil qui distinctio delectus corrupti eos maxime, voluptatibus nam nobis. Blanditiis aliquid fugiat laborum nam.
-                Maxime quia obcaecati numquam, veniam necessitatibus molestiae debitis! Sed quidem minus unde accusantium ratione obcaecati. Porro similique eos fugiat vel in, debitis molestiae sapiente voluptas perspiciatis aliquid laboriosam, fugit nostrum.
-                Dignissimos unde aliquid ab enim quos temporibus obcaecati earum inventore, quaerat illum distinctio vel eum? Dolore quam voluptatem voluptas laudantium doloribus dolor non, saepe nam iste. Consequatur accusantium mollitia nisi?</p>
+                <h3 class="title">O poderoso chefão (1972)</h3>
+                <h4 class="originalTitle">The Godfather</h4>
+                <p class="description">O patriarca idoso de uma dinastia do crime organizado transfere o controle de seu império clandestino para seu filho relutante.</p>
             </div>
         </div>
 
         <div class="card serie">
-            <img src="https://placehold.co/300x400/orange/white?text=Fresh+Prince" alt="place-holder">
+            <img src="https://m.media-amazon.com/images/M/MV5BOGFhZTA2MjctYmUwYy00NzQzLTk5MmMtZTg0MTk0MzhiNGQ3XkEyXkFqcGc@._V1_.jpg">
             <div class="card-content">
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa at veritatis id molestiae error, eligendi delectus tenetur vitae amet natus incidunt officia itaque quo optio accusantium nemo perspiciatis, non dolorum?
-                Inventore porro velit a. Ratione quae tenetur sint reiciendis nihil veniam rerum perferendis ad repellendus quia consequatur, tempore vero quos odio nisi. Mollitia deleniti aspernatur consectetur id illo natus in!
-                Recusandae, assumenda nostrum at quidem autem quas rerum aliquam repellat illum voluptates commodi modi odio nihil qui distinctio delectus corrupti eos maxime, voluptatibus nam nobis. Blanditiis aliquid fugiat laborum nam.
-                Maxime quia obcaecati numquam, veniam necessitatibus molestiae debitis! Sed quidem minus unde accusantium ratione obcaecati. Porro similique eos fugiat vel in, debitis molestiae sapiente voluptas perspiciatis aliquid laboriosam, fugit nostrum.
-                Dignissimos unde aliquid ab enim quos temporibus obcaecati earum inventore, quaerat illum distinctio vel eum? Dolore quam voluptatem voluptas laudantium doloribus dolor non, saepe nam iste. Consequatur accusantium mollitia nisi?</p>
+                <h3 class="title">Bel-Air (2022)</h3>
+                <h4 class="originalTitle">Bel-Air</h4>
+                <p class="description">A série segue a complicada jornada de Will Smith das ruas do oeste da Filadélfia até as mansões fechadas de Bel-Air.</p>
             </div>
         </div>
 
-        <div class="card filme">
-            <img src="https://placehold.co/300x400/orange/white?text=Fresh+Prince" alt="place-holder">
+        <div class="card serie">
+            <img src="https://upload.wikimedia.org/wikipedia/pt/e/e9/Breaking_bad_2_temporada_poster.jpg">
             <div class="card-content">
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa at veritatis id molestiae error, eligendi delectus tenetur vitae amet natus incidunt officia itaque quo optio accusantium nemo perspiciatis, non dolorum?
-                Inventore porro velit a. Ratione quae tenetur sint reiciendis nihil veniam rerum perferendis ad repellendus quia consequatur, tempore vero quos odio nisi. Mollitia deleniti aspernatur consectetur id illo natus in!
-                Recusandae, assumenda nostrum at quidem autem quas rerum aliquam repellat illum voluptates commodi modi odio nihil qui distinctio delectus corrupti eos maxime, voluptatibus nam nobis. Blanditiis aliquid fugiat laborum nam.
-                Maxime quia obcaecati numquam, veniam necessitatibus molestiae debitis! Sed quidem minus unde accusantium ratione obcaecati. Porro similique eos fugiat vel in, debitis molestiae sapiente voluptas perspiciatis aliquid laboriosam, fugit nostrum.
-                Dignissimos unde aliquid ab enim quos temporibus obcaecati earum inventore, quaerat illum distinctio vel eum? Dolore quam voluptatem voluptas laudantium doloribus dolor non, saepe nam iste. Consequatur accusantium mollitia nisi?</p>
+                <h3 class="title">Breaking Bad: A Química do Mal (2008-2013)</h3>
+                <h4 class="originalTitle">Breaking Bad</h4>
+                <p class="description">Walter White é um modesto professor de química do ensino médio. 
+                    Quando descobre que tem câncer terminal, ele precisa encontrar uma maneira de garantir o bem-estar da família e toma uma decisão drástica: 
+                    produzir e comercializar metanfetamina.</p>
+            </div>
+        </div>
+
+        <div class="card doc">
+            <img src="https://1.bp.blogspot.com/-PVl1WNtLizY/TaEv7mcDlYI/AAAAAAAAC1U/FzfWECtXWWE/w1200-h630-p-k-no-nu/TIROS2.jpg">
+            <div class="card-content">
+               <h3 class="title">Tiros em Columbine (2002)</h3>
+                <h4 class="originalTitle">Bowling for Columbine</h4>
+                <p class="description">Michael Moore tenta descobrir por que a busca da felicidade americana está cheia de violência,
+                     explorando os acontecimentos que resultaram na tragédia na Columbine High School em 1999.</p>
             </div>
         </div>
 
 
         <div class="card doc">
-            <img src="https://placehold.co/300x400/orange/white?text=Fresh+Prince" alt="place-holder">
+            <img src="https://upload.wikimedia.org/wikipedia/pt/d/d6/13th_%28filme%29.png">
             <div class="card-content">
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa at veritatis id molestiae error, eligendi delectus tenetur vitae amet natus incidunt officia itaque quo optio accusantium nemo perspiciatis, non dolorum?
-                Inventore porro velit a. Ratione quae tenetur sint reiciendis nihil veniam rerum perferendis ad repellendus quia consequatur, tempore vero quos odio nisi. Mollitia deleniti aspernatur consectetur id illo natus in!
-                Recusandae, assumenda nostrum at quidem autem quas rerum aliquam repellat illum voluptates commodi modi odio nihil qui distinctio delectus corrupti eos maxime, voluptatibus nam nobis. Blanditiis aliquid fugiat laborum nam.
-                Maxime quia obcaecati numquam, veniam necessitatibus molestiae debitis! Sed quidem minus unde accusantium ratione obcaecati. Porro similique eos fugiat vel in, debitis molestiae sapiente voluptas perspiciatis aliquid laboriosam, fugit nostrum.
-                Dignissimos unde aliquid ab enim quos temporibus obcaecati earum inventore, quaerat illum distinctio vel eum? Dolore quam voluptatem voluptas laudantium doloribus dolor non, saepe nam iste. Consequatur accusantium mollitia nisi?</p>
-            </div>
-        </div>
-
-        <div class="card filme">
-            <img src="https://placehold.co/300x400/orange/white?text=Fresh+Prince" alt="place-holder">
-            <div class="card-content">
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa at veritatis id molestiae error, eligendi delectus tenetur vitae amet natus incidunt officia itaque quo optio accusantium nemo perspiciatis, non dolorum?
-                Inventore porro velit a. Ratione quae tenetur sint reiciendis nihil veniam rerum perferendis ad repellendus quia consequatur, tempore vero quos odio nisi. Mollitia deleniti aspernatur consectetur id illo natus in!
-                Recusandae, assumenda nostrum at quidem autem quas rerum aliquam repellat illum voluptates commodi modi odio nihil qui distinctio delectus corrupti eos maxime, voluptatibus nam nobis. Blanditiis aliquid fugiat laborum nam.
-                Maxime quia obcaecati numquam, veniam necessitatibus molestiae debitis! Sed quidem minus unde accusantium ratione obcaecati. Porro similique eos fugiat vel in, debitis molestiae sapiente voluptas perspiciatis aliquid laboriosam, fugit nostrum.
-                Dignissimos unde aliquid ab enim quos temporibus obcaecati earum inventore, quaerat illum distinctio vel eum? Dolore quam voluptatem voluptas laudantium doloribus dolor non, saepe nam iste. Consequatur accusantium mollitia nisi?</p>
-            </div>
-        </div>
-
-
-        <div class="card serie">
-            <img src="https://placehold.co/300x400/orange/white?text=Fresh+Prince" alt="place-holder">
-            <div class="card-content">
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa at veritatis id molestiae error, eligendi delectus tenetur vitae amet natus incidunt officia itaque quo optio accusantium nemo perspiciatis, non dolorum?
-                Inventore porro velit a. Ratione quae tenetur sint reiciendis nihil veniam rerum perferendis ad repellendus quia consequatur, tempore vero quos odio nisi. Mollitia deleniti aspernatur consectetur id illo natus in!
-                Recusandae, assumenda nostrum at quidem autem quas rerum aliquam repellat illum voluptates commodi modi odio nihil qui distinctio delectus corrupti eos maxime, voluptatibus nam nobis. Blanditiis aliquid fugiat laborum nam.
-                Maxime quia obcaecati numquam, veniam necessitatibus molestiae debitis! Sed quidem minus unde accusantium ratione obcaecati. Porro similique eos fugiat vel in, debitis molestiae sapiente voluptas perspiciatis aliquid laboriosam, fugit nostrum.
-                Dignissimos unde aliquid ab enim quos temporibus obcaecati earum inventore, quaerat illum distinctio vel eum? Dolore quam voluptatem voluptas laudantium doloribus dolor non, saepe nam iste. Consequatur accusantium mollitia nisi?</p>
+                <h3 class="title">13ª Emenda (2016)</h3>
+                <h4 class="originalTitle">13th</h4>
+                <p class="description">A 13ª Emenda é um documentário estadunidense de 2016. Centrado no sistema carcerário e racial dos EUA, 
+                    o título é uma referência à décima terceira emenda da Constituição dos Estados Unidos, que segundo o filme, 
+                    foi uma alternativa de manter trabalhos braçais mesmo após a abolição da escravidão, com o processo de encarceramento em massa.</p>    
             </div>
         </div>
     </div>
