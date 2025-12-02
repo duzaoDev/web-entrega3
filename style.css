@@ -1,209 +1,336 @@
-* {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, Helvetica, sans-serif;
-        }
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
 
+body {
+    background-color: #ffffff; /* Fundo branco da página */
+    padding-top: 80px; /* Roger Espaço para o header fixo */
+}
+
+header {
+    background-color: #2e2e2e; /* Fundo preto */
+    color: #ffffff;
+    display: flex;
+    justify-content: space-between; /* Separa menu e login */
+    align-items: center;
+    padding: 10px 40px;
+
+    position: fixed; /* roger OBRIGATÓRIO: Menu Fixo */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+nav {
+    display: flex; /* roger FLEXBOX: Para organizar os links */
+    gap: 5px;
+}
+
+nav a, .login-button a {
+    color: #ffffff;
+    margin-right: 15px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    
+    /* TRANSFORMAÇÃO EM BOTÃO */
+    padding: 8px 12px;          /* Espaço interno para dar corpo */
+    background-color: #2e2e2e;   /* Um cinza bem escuro, quase preto */
+    border-radius: 5px;
+    
+    /* PREPARAÇÃO DA ANIMAÇÃO */
+    transition: all 0,3s ease;   /* Animação rápida para parecer clique */
+    box-shadow: 0px 3px 0px #202020; /* Essa "borda" inferior cria a altura 3D */
+    text-decoration: none;
+}
+
+nav a:hover, .login-button a:hover {
+    color: #2e2e2e;
+    text-decoration: none;       /* Tira o sublinhado antigo */
+    background-color: #ffffff;   /* Fica levemente mais claro */
+    
+    /* A MÁGICA DO AFUNDAR */
+    transform: translateY(4px);  /* Empurra o botão 4px para baixo */
+    box-shadow: 0px 0px 0px #ffffff;/* Remove a sombra inferior (altura) */
+}
+
+.container {
+    /*max-width: 1200px; */
+    width: 100%;
+    margin: 40px auto; 
+    display: flex; /* MUDEI Para Flex*/
+    flex-wrap: wrap;  /* MUDEI Para Flex*/
+    gap: 30px; 
+    justify-content: center; /* Adicionado*/
+    padding: 0 40px;
+}
+
+
+.card {
+    background-color: #808080; 
+    color: white;
+    display: flex; 
+    box-shadow: 5px 5px 10px rgba(0,0,0,0.4); 
+    height: 250px; 
+    overflow: hidden;
+    padding: 10px; 
+    border-radius: 8px;
+    transition: transform 0.3s, box-shadow 0.3s;
+
+    /* Largura base (Telas > 1000px, 2 colunas) */
+    flex-basis: calc(50% - 15px); 
+    /*max-width: 700px; */ 
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 8px 8px 15px rgba(0,0,0,0.5);
+}
+
+
+.card img {
+    width: 35%; 
+    height: 100%;
+    object-fit: contain;/* cover; DECIDIR QUAL E MELHOR IMAGEM TAMANHO FIXO OU DANDO ZOOM*/ 
+    display: block;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+    padding: 5px; 
+    background-color: #fff;
+}
+
+.card-content {
+    width: 65%;
+    padding: 0 0 0 20px; 
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.card-content p {
+    font-size: 1rem;
+    line-height: 1.0;
+    text-align: justify;
+    flex-grow: 1;
+    
+    display: -webkit-box;
+    -webkit-line-clamp: 10; 
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.card-content h3 {
+    display: flex;
+    justify-content: center;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.card-content h4 {
+    font-weight: lighter;
+    font-style: italic;
+    display: flex;
+    justify-content: center;
+    line-height: 1.5;
+}
+
+.login-container {
+    display: flex;              
+    justify-content: center;    
+    align-items: center;        
+    height: 80vh;
+                    
+}
+
+.login-form {
+    border: 1px solid #ccc;
+    padding: 30px;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    width: 350px;              
+    display: flex;
+    flex-direction: column;     
+    gap: 15px;                  
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    color: #333;
+    font-weight: bold;
+}
+
+.form-group input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: box-shadow 0.3s ease; 
+}
+
+.form-group input:hover {
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+    border-color: #999;
+}
+
+.login-form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #e0e0e0; 
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    color: #333;
+    transition: background-color 0.3s;
+}
+
+.login-form button:hover {
+    background-color: #d0d0d0;
+}
+    
+
+/* @media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr; 
+    }
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}*/
+
+/* roger * RESPONSIVIDADE (MEDIA QUERIES - REQUISITOS DE RESOLUÇÃO) */
+
+/* REQUISITO: Telas com resolução máxima de 1000px (1 coluna) */
+@media (max-width: 1000px) {
         body {
-            background-color: #ffffff; /* Fundo branco da página */
-        }
+        padding-top: 80px; 
+    }
 
-        header {
-            background-color: #2e2e2e; /* Fundo preto */
-            color: #ffffff;
-            display: flex;
-            justify-content: space-between; /* Separa menu e login */
-            align-items: center;
-            padding: 20px 40px;
-        }
+    header {
+        flex-direction: row;
+        padding: 10px 2px;
+        min-height: auto;
+    }
+    nav {
+        flex-direction: row;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        margin-top: 0;
+    }
+    .container {
+        /* Restringe a largura para telas menores */
+        max-width: 700px;
+        padding: 0 20px;
+        gap: 20px;
+    }
+    .card {
+        flex-basis: calc(100% - 20px); /* 1 coluna */
+        /*max-width: 700px;*/
+        height: 220px;
+    }
+    .card img {
+        width: 30%; /* Imagem menor para 1 coluna */
+    }
+    .card-content {
+        width: 70%;
+    }
+    .card-content .description {
+        -webkit-line-clamp: 5; /* Ajusta o limite de linhas */
+    }
+}
 
-        nav a {
-            color: #ffffff;
-            margin-right: 15px;
-            font-size: 1.1rem;
-            cursor: pointer;
-            
-            /* TRANSFORMAÇÃO EM BOTÃO */
-            padding: 12px;          /* Espaço interno para dar corpo */
-            background-color: #2e2e2e;   /* Um cinza bem escuro, quase preto */
-            border-radius: 20px;
-            
-            /* PREPARAÇÃO DA ANIMAÇÃO */
-            transition: all 1s ease;   /* Animação rápida para parecer clique */
-            box-shadow: 2px 2px 0px #202020; /* Essa "borda" inferior cria a altura 3D */
-            text-decoration: none;
-        }
-
-        nav a:hover {
-            color: #2e2e2e;
-            text-decoration: none;       /* Tira o sublinhado antigo */
-            background-color: #ffffff;   /* Fica levemente mais claro */
-            
-            /* A MÁGICA DO AFUNDAR */
-            transform: translateY(4px);  /* Empurra o botão 4px para baixo */
-            box-shadow: 0px 0px 0px #ffffff;/* Remove a sombra inferior (altura) */
-        }
-
-
-        .login-button a {
-            color: #ffffff;
-            margin-right: 15px;
-            font-size: 1.1rem;
-            cursor: pointer;
-            
-            /* TRANSFORMAÇÃO EM BOTÃO */
-            padding: 12px;          /* Espaço interno para dar corpo */
-            background-color: #2e2e2e;   /* Um cinza bem escuro, quase preto */
-            border-radius: 20px;
-            
-            /* PREPARAÇÃO DA ANIMAÇÃO */
-            transition: all 1s ease;   /* Animação rápida para parecer clique */
-            box-shadow: 2px 2px 0px #202020; /* Essa "borda" inferior cria a altura 3D */
-            text-decoration: none;
-        }
-
-        .login-button a:hover {
-            color: #2e2e2e;
-            text-decoration: none;       /* Tira o sublinhado antigo */
-            background-color: #ffffff;   /* Fica levemente mais claro */
-            
-            /* A MÁGICA DO AFUNDAR */
-            transform: translateY(4px);  /* Empurra o botão 4px para baixo */
-            box-shadow: 0px 0px 0px #ffffff;/* Remove a sombra inferior (altura) */
-        }
+/* REQUISITO: Telas com resolução máxima de 535px (Card Empilhado) */
+@media (max-width: 535px) {
+    body {
+        padding-top: 280px; /* Mais espaço para o menu colapsado */
+    }
+    header {
+        flex-direction: column; /* Empilha logo/nav/login */
+        align-items: stretch; /* Estica para largura total */
+        padding: 10px 0; /* Remove padding lateral do header */
+    }
+    nav {
+        flex-direction: column; /* Coloca os links um abaixo do outro */
+        margin-top: 5px;
+        margin-bottom: 5px;
+        gap: 0; /* Remove gap entre links */
+    }
     
-
-
-        .container {
-            max-width: 1200px;
-            margin: 40px auto; 
-            display: grid;
-            grid-template-columns: 1fr 1fr; 
-            gap: 30px; 
-            padding: 0 20px;
-        }
-
+    nav a, .login-button a {
+        margin: 0;
+        padding: 12px 20px; /* Aumenta o padding para dar altura à linha */
+        border-radius: 0; /* Remove border-radius para preencher a linha */
+        background-color: transparent; /* Remove fundo dos links */
+        box-shadow: none; /* Remove efeito 3D */
+        text-align: center;
+        /* Garante que ocupe 100% */
+        width: 100%; 
+        display: block;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
     
-        .card {
-            background-color: #808080; 
-            color: white;
-            display: flex; 
-            box-shadow: 5px 5px 10px rgba(0,0,0,0.4); 
-            height: 250px; 
-            overflow: hidden;
-            padding: 10px; 
-        }
+    nav a:hover, .login-button a:hover {
+        transform: none; /* Remove transformação ao hover */
+        background-color: #444; /* Novo fundo ao hover */
+        box-shadow: none;
+    }
 
+    .login-button {
+        width: 100%;
+    }
     
-        .card img {
-            width: 45%; 
-            height: 100%;
-            object-fit: cover; 
-            display: block;
-            box-shadow: 2px 2px 5px rgba(0,0,0,0.5);
-        }
+    .login-button a {
+        border-top: none; 
+    }
+    .container {
+        gap: 15px;
+        margin-top: 20px;
+        padding: 0 10px;
+    }
 
-        .card-content {
-            width: 55%;
-            padding: 0 0 0 20px; 
-            display: flex;
-            flex-direction: column;
-            text-align: left;
-        }
+    .card {
+        flex-direction: column; /* Coloca a imagem em cima e o texto embaixo */
+        height: auto;
+        flex-basis: 100%; 
+        padding: 0;
+        box-shadow: 3px 3px 8px rgba(0,0,0,0.4);
+        /* Centraliza o card na horizontal */
+        margin: 0 auto; 
+    }
+    .card img {
+        width: 100%; 
+        height: auto; /* Altura automática para a proporção da imagem */
+        min-height: 180px; /* Garante que não fique muito pequena */
+        border-radius: 8px 8px 0 0;
+        /* Retira o padding e background branco que adicionamos para o object-fit: contain; pois na imagem de referência ele parece preencher sem bordas. */
+        padding: 0; 
+        background-color: transparent;
+        /* Volta a ser 'cover' para preencher o espaço, se necessário */
+        object-fit: cover;
+    }
+    .card-content {
+        width: 100%; /* Conteúdo ocupa 100% da largura */
+        padding: 15px;
+        text-align: center;
+    }
+    .card-content .title, .card-content .originalTitle {
+        text-align: center; /* Títulos centralizados */
+    }
+    .card-content .description {
+        -webkit-line-clamp: 4; 
+    }
+}
 
-        .card-content p {
-            font-size: 1rem;
-            line-height: 1.0;
-            text-align: justify;
-            
-            display: -webkit-box;
-            -webkit-line-clamp: 10; 
-            -webkit-box-orient: vertical;
-            overflow: hidden;
-        }
 
-        .card-content h3 {
-            display: flex;
-            justify-content: center;
-            line-height: 1.5;
-            text-align: center;
-        }
-
-        .card-content h4 {
-            font-weight: lighter;
-            font-style: italic;
-            display: flex;
-            justify-content: center;
-            line-height: 1.5;
-        }
-        
-        .login-container {
-            display: flex;              
-            justify-content: center;    
-            align-items: center;        
-            height: 80vh;               
-        }
-
-        .login-form {
-            border: 1px solid #ccc;
-            padding: 30px;
-            border-radius: 10px;
-            background-color: #f9f9f9;
-            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
-            width: 350px;              
-            display: flex;
-            flex-direction: column;     
-            gap: 15px;                  
-        }
-
-        .form-group {
-            display: flex;
-            flex-direction: column;
-            text-align: left;
-        }
-
-        .form-group label {
-            margin-bottom: 5px;
-            color: #333;
-            font-weight: bold;
-        }
-
-        .form-group input {
-            padding: 10px;
-            border: 1px solid #ccc;
-            border-radius: 5px;
-            outline: none;
-            transition: box-shadow 0.3s ease; 
-        }
-
-        .form-group input:hover {
-            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
-        }
-
-        .login-form button {
-            width: 100%;
-            padding: 10px;
-            background-color: #e0e0e0; 
-            border: 1px solid #ccc;
-            border-radius: 5px;
-            cursor: pointer;
-            font-weight: bold;
-            color: #333;
-            transition: background-color 0.3s;
-        }
-
-        .login-form button:hover {
-            background-color: #d0d0d0;
-        }
-            
-
-        @media (max-width: 768px) {
-            .container {
-                grid-template-columns: 1fr; 
-            }
-            header {
-                flex-direction: column;
-                gap: 10px;
-            }
-        }
